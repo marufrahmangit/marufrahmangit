@@ -1,5 +1,5 @@
 # Maruf Rahman
-**Solutions & Implementation Engineer | APIs · Webhooks · System Integration · AI Automation | 8+ yrs building & shipping in regulated SaaS**
+**Forward Deployed Engineer | Engineering Management | AI Workflow Automation · APIs · Webhooks · System Integration | 8+ yrs building & shipping in regulated SaaS**
 
 [![Website](https://img.shields.io/badge/Website-marufrahman.dev-blue)](https://marufrahman.dev)
 [![Security & Compliance](https://img.shields.io/badge/Portfolio-sec.marufrahman.dev-blue)](https://sec.marufrahman.dev/)
