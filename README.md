@@ -1,5 +1,5 @@
 # Maruf Rahman
-**Forward Deployed Engineer | Technical Manager | AI Workflow Automation · APIs · Webhooks · System Integration | 8+ yrs building & shipping in regulated SaaS**
+**Forward Deployed Engineer | Technical Manager | AI Workflow Automation · APIs & Webhook Integration · System Security | 8+ yrs building & shipping in regulated SaaS (HIPAA/SOC2)**
 
 [![Website](https://img.shields.io/badge/Website-marufrahman.dev-blue)](https://marufrahman.dev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sec.marufrahman.dev-orange)](https://sec.marufrahman.dev/)
