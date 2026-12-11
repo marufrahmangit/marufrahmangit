@@ -18,7 +18,7 @@ Senior Site Reliability Engineer @ MetLife
 
 ## Side work
 
-I founded and run [CartMix](https://cartmixbd.com), an e-commerce business. I build its software: an AI tool that extracts orders from Bengali/English text and images, a WhatsApp-to-WooCommerce automation pipeline, courier webhook integrations, and Order Ops, a mobile-first PWA for staff order management.
+I founded and run [CARTMIX](https://cartmixbd.com), an e-commerce business. I build its software: an AI tool that extracts orders from Bengali/English text and images, a WhatsApp-to-WooCommerce automation pipeline, courier webhook integrations, and Order Ops, a mobile-first PWA for staff order management.
 
 ## Writing
 
